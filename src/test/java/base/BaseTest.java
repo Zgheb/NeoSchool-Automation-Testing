@@ -21,7 +21,7 @@ import java.util.Date;
 public class BaseTest {
 //(1 seule classe pour : driver + Extent + screenshot + teardown)
     protected WebDriver driver;
-    protected static ExtentReports extent;
+    protected  ExtentReports extent;
     protected ExtentTest test;
 
     protected final String baseUrl =
@@ -52,7 +52,6 @@ public class BaseTest {
     public void setUp() {
         driver = new ChromeDriver();
         driver.manage().window().maximize();
-        driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(0));
 
         driver.get(baseUrl);
     }

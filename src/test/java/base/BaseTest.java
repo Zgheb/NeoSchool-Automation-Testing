@@ -23,16 +23,17 @@ public class BaseTest {
     protected WebDriver driver;
     protected  ExtentReports extent;
     protected ExtentTest test;
-
+//le variable baseUrl désigne l'adresse du site web
     protected final String baseUrl =
             "https://opensource-demo.orangehrmlive.com/web/index.php/auth/login";
-
+// le variable reportDir contient le chemin du rapport d'exécution final du test
     private static final String reportDir =
             System.getProperty("user.dir") + File.separator + "test-output" + File.separator + "custom-report";
 
     //@BeforeSuite est une annotation TestNG permet a la methode beforesuite de s'executer une seule fois avant tout les tests @Test
     @BeforeSuite
     public void beforeSuite() {
+    	//cette fonction va créer un rapport d'éxécution dans le dossier test-output/custom-report, elle va s'éxécuter une seule fois avant tous les tests
         new File(reportDir).mkdirs();
 
         String timestamp = new SimpleDateFormat("yyyy-MM-dd HH-mm-ss").format(new Date());

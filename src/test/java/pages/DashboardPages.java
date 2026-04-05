@@ -16,7 +16,11 @@ public class DashboardPages {
 	}
 	private final By PhotoDeprofil = By.cssSelector(".oxd-topbar-header-userarea");
 	private final By BarrePrincipale = By.xpath("//a[@class='oxd-brand']");
-
+	private final By PIM = By.xpath("//span[normalize-space()='PIM']");
+	
+	public void clickpim () {
+		wait.until(ExpectedConditions.visibilityOfElementLocated(PIM)).click();
+	}
 	public boolean isPhotoDeprofilDisplayed() {
 		return wait.until(ExpectedConditions.visibilityOfElementLocated(PhotoDeprofil)).isDisplayed();
 	}

@@ -1,13 +1,14 @@
 package tests;
 
 import org.testng.Assert;
+import org.testng.annotations.Test;
 
 import base.BaseTest;
 import pages.DashboardPages;
 import pages.LoginPage;
 
 public class TC001_TesterLaConnexionAvecdesInformationsValides extends BaseTest{
-
+@Test
 	public void SuiteDeTest1() {
 	LoginPage loginpage=new LoginPage(driver);
 	DashboardPages dashboardpages = new DashboardPages(driver);

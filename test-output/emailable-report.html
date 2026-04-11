@@ -8,11 +8,26 @@
 <body>
 <table>
 <tr><th>Test</th><th># Passed</th><th># Skipped</th><th># Retried</th><th># Failed</th><th>Time (ms)</th><th>Included Groups</th><th>Excluded Groups</th></tr>
-<tr><th colspan="8">Default suite</th></tr>
-<tr><td><a href="#t0">Default test</a></td><td class="num">1</td><td class="num">0</td><td class="num">0</td><td class="num">0</td><td class="num">21,172</td><td></td><td></td></tr>
+<tr><th colspan="8">OrangeHRM Automation Suite</th></tr>
+<tr><td><a href="#t0">Parallel Tests</a></td><td class="num">0</td><td class="num">0</td><td class="num">0</td><td class="num attn">2</td><td class="num">9,816</td><td></td><td></td></tr>
 </table>
-<table id='summary'><thead><tr><th>Class</th><th>Method</th><th>Start</th><th>Time (ms)</th></tr></thead><tbody><tr><th colspan="4">Default suite</th></tr></tbody><tbody id="t0"><tr><th colspan="4">Default test &#8212; passed</th></tr><tr class="passedeven"><td rowspan="1">tests.EmployeeTest</td><td><a href="#m0">searchEmployee</a></td><td rowspan="1">1773086515424</td><td rowspan="1">7588</td></tr></tbody>
+<table id='summary'><thead><tr><th>Class</th><th>Method</th><th>Start</th><th>Time (ms)</th></tr></thead><tbody><tr><th colspan="4">OrangeHRM Automation Suite</th></tr></tbody><tbody id="t0"><tr><th colspan="4">Parallel Tests &#8212; failed</th></tr><tr class="failedeven"><td rowspan="1">tests.TC001_TesterLaConnexionAvecdesInformationsValides</td><td><a href="#m0">SuiteDeTest1</a></td><td rowspan="1">1775940541639</td><td rowspan="1">4876</td></tr><tr class="failedodd"><td rowspan="1">tests.TC5_chercherunemploye</td><td><a href="#m1">tc5</a></td><td rowspan="1">1775940545586</td><td rowspan="1">5</td></tr></tbody>
 </table>
-<h2>Default test</h2><h3 id="m0">tests.EmployeeTest#searchEmployee</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h2>Parallel Tests</h2><h3 id="m0">tests.TC001_TesterLaConnexionAvecdesInformationsValides#SuiteDeTest1</h3><table class="result"><tr><th>Exception</th></tr><tr><td><div class="stacktrace">java.lang.AssertionError: L&apos;utilisateur doit être redirigé vers la page d&apos;accueil (dashboard) expected [true] but found [false]
+	at tests.TC001_TesterLaConnexionAvecdesInformationsValides.SuiteDeTest1(TC001_TesterLaConnexionAvecdesInformationsValides.java:40)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+... Removed 14 stack frames</div></td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m1">tests.TC5_chercherunemploye#tc5</h3><table class="result"><tr><th>Exception</th></tr><tr><td><div class="stacktrace">java.lang.NullPointerException: Cannot invoke &quot;com.aventstack.extentreports.ExtentReports.createTest(String)&quot; because &quot;this.extent&quot; is null
+	at tests.TC5_chercherunemploye.tc5(TC5_chercherunemploye.java:23)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+... Removed 11 stack frames</div></td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
 </body>
 </html>

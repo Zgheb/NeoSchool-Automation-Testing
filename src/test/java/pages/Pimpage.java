@@ -37,6 +37,7 @@ public class Pimpage {
 		
 	}
 	public void EntrerEmployeename(String EmployeenameValue) {
+		wait.until(ExpectedConditions.visibilityOfElementLocated(Employeename)).clear();
 		wait.until(ExpectedConditions.visibilityOfElementLocated(Employeename)).sendKeys(EmployeenameValue);
 	}
 	
@@ -63,5 +64,6 @@ public class Pimpage {
 		String PimUrl=driver.getCurrentUrl();
 		return PimUrl.contains("pim");
 		}
+	
 
 }

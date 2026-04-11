@@ -3,15 +3,15 @@
 <suite name="Failed suite [OrangeHRM Suite]" guice-stage="DEVELOPMENT">
   <test thread-count="5" name="Login Tests(failed)">
     <classes>
-      <class name="tests.Employee">
+      <class name="tests.TC5_chercherunemploye">
         <methods>
           <include name="setUp"/>
-          <include name="searchEmployee"/>
           <include name="tearDown"/>
           <include name="beforeSuite"/>
           <include name="afterSuite"/>
+          <include name="tc5"/>
         </methods>
-      </class> <!-- tests.Employee -->
+      </class> <!-- tests.TC5_chercherunemploye -->
     </classes>
   </test> <!-- Login Tests(failed) -->
 </suite> <!-- Failed suite [OrangeHRM Suite] -->

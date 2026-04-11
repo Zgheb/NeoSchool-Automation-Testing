@@ -1,40 +1,116 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+<testng-results ignored="0" total="2" passed="0" failed="2" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2026-03-09T21:01:42 GMT+01:00" name="Default suite" finished-at="2026-03-09T21:02:03 GMT+01:00" duration-ms="21172">
+  <suite started-at="2026-04-11T22:48:58 CEST" name="OrangeHRM Automation Suite" finished-at="2026-04-11T22:49:07 CEST" duration-ms="9816">
     <groups>
     </groups>
-    <test started-at="2026-03-09T21:01:42 GMT+01:00" name="Default test" finished-at="2026-03-09T21:02:03 GMT+01:00" duration-ms="21172">
-      <class name="tests.EmployeeTest">
-        <test-method is-config="true" signature="beforeSuite()[pri:0, instance:tests.EmployeeTest@55fe41ea]" started-at="2026-03-09T21:01:41 GMT+01:00" name="beforeSuite" finished-at="2026-03-09T21:01:42 GMT+01:00" duration-ms="264" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- beforeSuite -->
-        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.EmployeeTest@55fe41ea]" started-at="2026-03-09T21:01:42 GMT+01:00" name="setUp" finished-at="2026-03-09T21:01:55 GMT+01:00" duration-ms="13195" status="PASS">
+    <test started-at="2026-04-11T22:48:58 CEST" name="Parallel Tests" finished-at="2026-04-11T22:49:07 CEST" duration-ms="9816">
+      <class name="tests.TC5_chercherunemploye">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.TC5_chercherunemploye@229d10bd]" started-at="2026-04-11T22:48:58 CEST" name="setUp" finished-at="2026-04-11T22:49:05 CEST" duration-ms="7375" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setUp -->
-        <test-method signature="searchEmployee()[pri:0, instance:tests.EmployeeTest@55fe41ea]" started-at="2026-03-09T21:01:55 GMT+01:00" name="searchEmployee" finished-at="2026-03-09T21:02:03 GMT+01:00" duration-ms="7588" status="PASS">
+        <test-method signature="tc5()[pri:0, instance:tests.TC5_chercherunemploye@229d10bd]" started-at="2026-04-11T22:49:05 CEST" name="tc5" finished-at="2026-04-11T22:49:05 CEST" duration-ms="5" status="FAIL">
+          <exception class="java.lang.NullPointerException">
+            <message>
+              <![CDATA[Cannot invoke "com.aventstack.extentreports.ExtentReports.createTest(String)" because "this.extent" is null]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.NullPointerException: Cannot invoke "com.aventstack.extentreports.ExtentReports.createTest(String)" because "this.extent" is null
+at tests.TC5_chercherunemploye.tc5(TC5_chercherunemploye.java:23)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
+at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+at org.testng.internal.thread.graph.TestNGFutureTask.run(TestNGFutureTask.java:22)
+at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+at java.base/java.lang.Thread.run(Thread.java:1583)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.NullPointerException -->
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- searchEmployee -->
-        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:tests.EmployeeTest@55fe41ea]" started-at="2026-03-09T21:02:03 GMT+01:00" name="tearDown" finished-at="2026-03-09T21:02:03 GMT+01:00" duration-ms="306" status="PASS">
+        </test-method> <!-- tc5 -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:tests.TC5_chercherunemploye@229d10bd]" started-at="2026-04-11T22:49:05 CEST" name="tearDown" finished-at="2026-04-11T22:49:05 CEST" duration-ms="364" status="PASS">
           <params>
             <param index="0">
               <value>
-                <![CDATA[[TestResult name=searchEmployee status=SUCCESS method=EmployeeTest.searchEmployee()[pri:0, instance:tests.EmployeeTest@55fe41ea] output={null}]]]>
+                <![CDATA[[TestResult name=tc5 status=FAILURE method=TC5_chercherunemploye.tc5()[pri:0, instance:tests.TC5_chercherunemploye@229d10bd] output={null}]]]>
               </value>
             </param>
           </params>
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tearDown -->
-        <test-method is-config="true" signature="afterSuite()[pri:0, instance:tests.EmployeeTest@55fe41ea]" started-at="2026-03-09T21:02:03 GMT+01:00" name="afterSuite" finished-at="2026-03-09T21:02:03 GMT+01:00" duration-ms="296" status="PASS">
+      </class> <!-- tests.TC5_chercherunemploye -->
+      <class name="tests.TC001_TesterLaConnexionAvecdesInformationsValides">
+        <test-method is-config="true" signature="beforeSuite()[pri:0, instance:tests.TC001_TesterLaConnexionAvecdesInformationsValides@15b204a1]" started-at="2026-04-11T22:48:57 CEST" name="beforeSuite" finished-at="2026-04-11T22:48:58 CEST" duration-ms="289" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeSuite -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.TC001_TesterLaConnexionAvecdesInformationsValides@15b204a1]" started-at="2026-04-11T22:48:58 CEST" name="setUp" finished-at="2026-04-11T22:49:01 CEST" duration-ms="3425" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="SuiteDeTest1()[pri:0, instance:tests.TC001_TesterLaConnexionAvecdesInformationsValides@15b204a1]" started-at="2026-04-11T22:49:01 CEST" name="SuiteDeTest1" finished-at="2026-04-11T22:49:06 CEST" duration-ms="4876" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[L'utilisateur doit être redirigé vers la page d'accueil (dashboard) expected [true] but found [false]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: L'utilisateur doit être redirigé vers la page d'accueil (dashboard) expected [true] but found [false]
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.failNotEquals(Assert.java:1590)
+at org.testng.Assert.assertTrue(Assert.java:57)
+at tests.TC001_TesterLaConnexionAvecdesInformationsValides.SuiteDeTest1(TC001_TesterLaConnexionAvecdesInformationsValides.java:40)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
+at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+at org.testng.internal.thread.graph.TestNGFutureTask.run(TestNGFutureTask.java:22)
+at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+at java.base/java.lang.Thread.run(Thread.java:1583)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- SuiteDeTest1 -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:tests.TC001_TesterLaConnexionAvecdesInformationsValides@15b204a1]" started-at="2026-04-11T22:49:06 CEST" name="tearDown" finished-at="2026-04-11T22:49:07 CEST" duration-ms="1422" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=SuiteDeTest1 status=FAILURE method=TC001_TesterLaConnexionAvecdesInformationsValides.SuiteDeTest1()[pri:0, instance:tests.TC001_TesterLaConnexionAvecdesInformationsValides@15b204a1] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="afterSuite()[pri:0, instance:tests.TC001_TesterLaConnexionAvecdesInformationsValides@15b204a1]" started-at="2026-04-11T22:49:08 CEST" name="afterSuite" finished-at="2026-04-11T22:49:08 CEST" duration-ms="525" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- afterSuite -->
-      </class> <!-- tests.EmployeeTest -->
-    </test> <!-- Default test -->
-  </suite> <!-- Default suite -->
+      </class> <!-- tests.TC001_TesterLaConnexionAvecdesInformationsValides -->
+    </test> <!-- Parallel Tests -->
+  </suite> <!-- OrangeHRM Automation Suite -->
 </testng-results>

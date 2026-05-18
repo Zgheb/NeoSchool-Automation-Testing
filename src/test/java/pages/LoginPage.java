@@ -2,47 +2,98 @@ package pages;
 
 import java.time.Duration;
 
-import org.openqa.selenium.*;
-import org.openqa.selenium.support.ui.*;
+import org.openqa.selenium.By;
+import org.openqa.selenium.WebDriver;
+
+import org.openqa.selenium.support.ui.ExpectedConditions;
+import org.openqa.selenium.support.ui.Select;
+import org.openqa.selenium.support.ui.WebDriverWait;
 
 public class LoginPage {
 
     WebDriver driver;
-    WebDriverWait wait;
 
+    // Locators
+    By emailField =
+            By.xpath("//input[@id='email']");
+
+    By passwordField =
+            By.xpath("//input[@id='password']");
+
+    By userTypeDropdown =
+            By.xpath("//select[@id='userType']");
+
+    By loginButton =
+            By.xpath("//button[normalize-space()='Se connecter']");
+
+    // Merchant menu verification
+    By transactionBNPLMenu =
+            By.xpath("//div[normalize-space()='Transactions BNPL']");
+
+    // Constructor
     public LoginPage(WebDriver driver) {
+
         this.driver = driver;
-        this.wait = new WebDriverWait(driver, Duration.ofSeconds(20));
     }
 
-    private final By schoolCode = By.cssSelector("input[id='data.school_code']");
-    private final By email = By.cssSelector("input[id='data.email']");
-    private final By password = By.cssSelector("input[id='data.password']");
-    private final By loginBtn = By.xpath("//button[@type='submit']");
-//eviter OperURL
-    public void openUrl() {
-        driver.get("https://app.neoschool.innoteam.tn/neoschool");
+    // Enter email
+    public void enterEmail(String email) {
+
+        driver.findElement(emailField).sendKeys(email);
     }
 
-    public void enterSchoolCode(String value) {
-        wait.until(ExpectedConditions.elementToBeClickable(schoolCode)).sendKeys(value);
-      //  el.clear();//valeur par defaut 
-        
+    // Enter password
+    public void enterPassword(String password) {
+
+        driver.findElement(passwordField).sendKeys(password);
     }
 
-    public void enterEmail(String value) {
-        WebElement el = wait.until(ExpectedConditions.visibilityOfElementLocated(email));
-        el.clear();
-        el.sendKeys(value);
+    // Select EasyPay profile
+    public void selectEasyPayUser() {
+
+        Select select =
+                new Select(driver.findElement(userTypeDropdown));
+
+        select.selectByValue("easypay");
     }
 
-    public void enterPassword(String value) {
-        WebElement el = wait.until(ExpectedConditions.visibilityOfElementLocated(password));
-        el.clear();
-        el.sendKeys(value);
-    }
-
+    // Click login
     public void clickLogin() {
-        wait.until(ExpectedConditions.visibilityOfElementLocated(loginBtn)).click();
+
+        driver.findElement(loginButton).click();
+    }
+
+    // Complete Merchant login
+    public void loginMerchant() {
+
+        enterEmail("zoom@yopmail.com");
+
+        enterPassword("Easy1234567*");
+
+        selectEasyPayUser();
+
+        clickLogin();
+    }
+
+    // Verify Merchant login success
+    public boolean isMerchantLoginSuccessful() {
+
+        try {
+
+            WebDriverWait wait =
+                    new WebDriverWait(driver, Duration.ofSeconds(15));
+
+            wait.until(
+                    ExpectedConditions.visibilityOfElementLocated(
+                            transactionBNPLMenu
+                    )
+            );
+
+            return true;
+
+        } catch (Exception e) {
+
+            return false;
+        }
     }
 }

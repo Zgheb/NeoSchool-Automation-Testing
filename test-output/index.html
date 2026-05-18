@@ -50,7 +50,7 @@
               <ul>
                 <li>
                   <a href="#" panel-name="test-xml-Default_suite" class="navigator-link ">
-                    <span>C:\Users\Poste1-PC\AppData\Local\Temp\testng-eclipse--1909168890\testng-customsuite.xml</span>
+                    <span>C:\Users\Poste1-PC\AppData\Local\Temp\testng-eclipse--1459610190\testng-customsuite.xml</span>
                   </a> <!-- navigator-link  -->
                 </li>
                 <li>
@@ -103,7 +103,7 @@
                     <div class="method-list-content failed suite-Default_suite">
                       <span>
                         <img src="failed.png" width="3%"/>
-                        <a href="#" panel-name="suite-Default_suite" title="tests.TC_07_CreateClass" class="method navigator-link" hash-for-method="createClassTest">createClassTest</a> <!-- method navigator-link -->
+                        <a href="#" panel-name="suite-Default_suite" title="tests.BNPLEcheancierTest" class="method navigator-link" hash-for-method="verifyBNPLEcheancierTest">verifyBNPLEcheancierTest</a> <!-- method navigator-link -->
                       </span>
                       <br/>
                     </div> <!-- method-list-content failed suite-Default_suite -->
@@ -121,19 +121,19 @@
           <div class="suite-Default_suite-class-failed">
             <div class="main-panel-header rounded-window-top">
               <img src="failed.png"/>
-              <span class="class-name">tests.TC_07_CreateClass</span>
+              <span class="class-name">tests.BNPLEcheancierTest</span>
             </div> <!-- main-panel-header rounded-window-top -->
             <div class="main-panel-content rounded-window-bottom">
               <div class="method">
                 <div class="method-content">
-                  <a name="createClassTest">
-                  </a> <!-- createClassTest -->
-                  <span class="method-name">createClassTest</span>
-                  <div class="stack-trace">java.lang.AssertionError: ❌ Level validation message not displayed expected [true] but found [false]
+                  <a name="verifyBNPLEcheancierTest">
+                  </a> <!-- verifyBNPLEcheancierTest -->
+                  <span class="method-name">verifyBNPLEcheancierTest</span>
+                  <div class="stack-trace">java.lang.AssertionError: Échéancier non généré expected [true] but found [false]
 	at org.testng.Assert.fail(Assert.java:111)
 	at org.testng.Assert.failNotEquals(Assert.java:1590)
 	at org.testng.Assert.assertTrue(Assert.java:57)
-	at tests.TC_07_CreateClass.createClassTest(TC_07_CreateClass.java:82)
+	at tests.BNPLEcheancierTest.verifyBNPLEcheancierTest(BNPLEcheancierTest.java:58)
 	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
 	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
 	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
@@ -169,7 +169,7 @@
         </div> <!-- panel Default_suite -->
         <div panel-name="test-xml-Default_suite" class="panel">
           <div class="main-panel-header rounded-window-top">
-            <span class="header-content">C:\Users\Poste1-PC\AppData\Local\Temp\testng-eclipse--1909168890\testng-customsuite.xml</span>
+            <span class="header-content">C:\Users\Poste1-PC\AppData\Local\Temp\testng-eclipse--1459610190\testng-customsuite.xml</span>
           </div> <!-- main-panel-header rounded-window-top -->
           <div class="main-panel-content rounded-window-bottom">
             <pre>
@@ -178,7 +178,7 @@
 &lt;suite name=&quot;Default suite&quot; guice-stage=&quot;DEVELOPMENT&quot;&gt;
   &lt;test thread-count=&quot;5&quot; name=&quot;Default test&quot; verbose=&quot;2&quot;&gt;
     &lt;classes&gt;
-      &lt;class name=&quot;tests.TC_07_CreateClass&quot;/&gt;
+      &lt;class name=&quot;tests.BNPLEcheancierTest&quot;/&gt;
     &lt;/classes&gt;
   &lt;/test&gt; &lt;!-- Default test --&gt;
 &lt;/suite&gt; &lt;!-- Default suite --&gt;
@@ -220,14 +220,14 @@ data.addColumn('string', 'Class');
 data.addColumn('number', 'Time (ms)');
 data.addRows(1);
 data.setCell(0, 0, 0)
-data.setCell(0, 1, 'createClassTest')
-data.setCell(0, 2, 'tests.TC_07_CreateClass')
-data.setCell(0, 3, 35915);
+data.setCell(0, 1, 'verifyBNPLEcheancierTest')
+data.setCell(0, 2, 'tests.BNPLEcheancierTest')
+data.setCell(0, 3, 15500);
 window.suiteTableData['Default_suite']= { tableData: data, tableDiv: 'times-div-Default_suite'}
 return data;
 }
               </script>
-              <span class="suite-total-time">Total running time: 35 seconds</span>
+              <span class="suite-total-time">Total running time: 15 seconds</span>
               <div id="times-div-Default_suite">
               </div> <!-- times-div-Default_suite -->
             </div> <!-- times-div -->
@@ -253,30 +253,28 @@ return data;
           </div> <!-- main-panel-header rounded-window-top -->
           <div class="main-panel-content rounded-window-bottom">
             <div class="chronological-class">
-              <div class="chronological-class-name">tests.TC_07_CreateClass</div> <!-- chronological-class-name -->
+              <div class="chronological-class-name">tests.BNPLEcheancierTest</div> <!-- chronological-class-name -->
               <div class="configuration-suite before">
                 <span class="method-name">beforeSuite</span>
                 <span class="method-start">0 ms</span>
               </div> <!-- configuration-suite before -->
               <div class="configuration-method before">
                 <span class="method-name">setUp</span>
-                <span class="method-start">161 ms</span>
+                <span class="method-start">170 ms</span>
               </div> <!-- configuration-method before -->
               <div class="test-method">
                 <img src="failed.png">
                 </img>
-                <span class="method-name">createClassTest</span>
-                <span class="method-start">9744 ms</span>
+                <span class="method-name">verifyBNPLEcheancierTest</span>
+                <span class="method-start">4413 ms</span>
               </div> <!-- test-method -->
               <div class="configuration-method after">
-                <img src="failed.png">
-                </img>
-                <span class="method-name">tearDown([TestResult name=createClassTest status=FAILURE method=TC_07_CreateClass.createClassTest()[pri:0, in...)</span>
-                <span class="method-start">45670 ms</span>
+                <span class="method-name">tearDown([TestResult name=verifyBNPLEcheancierTest status=FAILURE method=BNPLEcheancierTest.verifyBNPLEcheanc...)</span>
+                <span class="method-start">19917 ms</span>
               </div> <!-- configuration-method after -->
               <div class="configuration-suite after">
                 <span class="method-name">afterSuite</span>
-                <span class="method-start">45810 ms</span>
+                <span class="method-start">20087 ms</span>
               </div> <!-- configuration-suite after -->
           </div> <!-- main-panel-content rounded-window-bottom -->
         </div> <!-- panel -->

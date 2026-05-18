@@ -3,15 +3,15 @@
 <suite name="Failed suite [Default suite]" guice-stage="DEVELOPMENT">
   <test thread-count="5" name="Default test(failed)">
     <classes>
-      <class name="tests.TC_07_CreateClass">
+      <class name="tests.BNPLEcheancierTest">
         <methods>
           <include name="setUp"/>
           <include name="tearDown"/>
           <include name="beforeSuite"/>
           <include name="afterSuite"/>
-          <include name="createClassTest"/>
+          <include name="verifyBNPLEcheancierTest"/>
         </methods>
-      </class> <!-- tests.TC_07_CreateClass -->
+      </class> <!-- tests.BNPLEcheancierTest -->
     </classes>
   </test> <!-- Default test(failed) -->
 </suite> <!-- Failed suite [Default suite] -->
